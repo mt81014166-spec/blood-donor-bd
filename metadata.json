@@ -1,0 +1,6 @@
+{
+  "name": "Blood Donor BD",
+  "description": "একটি আধুনিক, স্বয়ংসম্পূর্ণ রক্তদাতা এবং জরুরি রক্ত অনুসন্ধান অ্যাপ্লিকেশন যা সম্পূর্ণ বাংলায় তৈরি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
